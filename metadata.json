@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "All-in-one offline-first personal management system for everyday life, study, goals, habits, notes, and projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
